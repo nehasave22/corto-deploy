@@ -73,12 +73,7 @@ See the [Troubleshooting section](DEPLOYMENT_GUIDE.md#troubleshooting) of the de
 - **API key length warning** → your terminal duplicated the paste; retry
 - **"Limit on your account"** → your Linode plan tier is restricted; try `g6-nanode-1` or open a Linode support ticket
 
-## Contributing
 
-PRs welcome. Particular gaps:
-- macOS-tested but not yet validated on all WSL2 variants
-- Could add an option for using existing SSH keys instead of generating new ones
-- Could parameterize the OpenAI model (currently hardcoded to `gpt-4o-mini`)
 
 ## Credits
 
