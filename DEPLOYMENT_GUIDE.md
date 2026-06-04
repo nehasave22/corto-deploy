@@ -113,12 +113,12 @@ You'll see a summary block like:
 ```
 🎉 CORTO DEPLOYMENT COMPLETE
 📋 Instance Details:
-   Instance ID:   12345678
-   Public IP:     203.0.113.42
+   Instance ID:   
+   Public IP:    
    ...
 🌐 Access URLs:
-   ✅ UI:                 http://203.0.113.42:3000
-   ✅ API docs:           http://203.0.113.42:8000/docs
+   ✅ UI:                 http://lionode ip:3000
+   ✅ API docs:           http://linode ip:8000/docs
    ✅ Suggested prompts:  working
    ✅ Agent:              responding
 ```
