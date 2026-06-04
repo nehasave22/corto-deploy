@@ -85,6 +85,4 @@ PRs welcome. Particular gaps:
 - [agntcy/coffeeagntcy](https://github.com/agntcy/coffeeagntcy) — the actual Corto application
 - [AGNTCY](https://agntcy.org/) — the Internet of Agents project this is based on
 
-## License
 
-[Apache 2.0](LICENSE) — same as the upstream Corto project.
